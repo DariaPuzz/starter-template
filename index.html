@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Callium - продажа дизайнерской мебели" />
+    <title>App</title>
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <div class="page-header__wrapper container">
+        <div class="page-header__logo">
+          <img src="src/assets/logo.svg" width="20" height="20" alt="Логотип Callium" />
+        </div>
+        <nav class="site-nav site-nav--closed site-nav--no-js page-header__site-nav">
+          <ul class="site-nav__list">
+            <li class="site-nav__item"><a href="#">Мебель</a></li>
+            <li class="site-nav__item"><a href="#">Освещение</a></li>
+            <li class="site-nav__item"><a href="#">Текстиль</a></li>
+          </ul>
+        </nav>
+        <ul class="user-nav page-header__user-nav">
+          <li class="user-nav__item user-nav__item--search">
+            <a href="#" aria-label="Поиск по сайту"><span class="visually-hidden">Поиск по сайту</span></a>
+          </li>
+          <li class="user-nav__item user-nav__item--cart">
+            <a href="#" aria-label="Корзина"><span class="visually-hidden">Корзина</span></a>
+          </li>
+        </ul>
+        <button class="site-nav__button" type="button" aria-label="Показать/Скрыть меню"></button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <h1>Дизайнерская мебель "Callium"</h1>
+      <section class="main-screen container">
+        <div class="swiper-container main-screen__slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="product product--slider">
+                <div class="product__info">
+                  <h2>Дизайнерская мебель</h2>
+                  <h3>Кресло "Антиква"</h3>
+                  <p><span>$380</span>$240</p>
+                  <button class="product__button" type="button">Купить</button>
+                </div>
+                <div class="product__image">
+                  <img src="src/assets/main-chair-desktop.jpg" width="532" height="751" alt="Кресло Антиква" />
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product product--slider">
+                <div class="product__info">
+                  <h2>Дизайнерская мебель</h2>
+                  <h3>Кресло "Антиква"</h3>
+                  <p><span>$380</span>$240</p>
+                  <button class="product__button" type="button">Купить</button>
+                </div>
+                <div class="product__image">
+                  <img src="src/assets/main-chair-desktop.jpg" width="532" height="751" alt="Кресло Антиква" />
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product product--slider">
+                <div class="product__info">
+                  <h2>Дизайнерская мебель</h2>
+                  <h3>Кресло "Антиква"</h3>
+                  <p><span>$380</span>$240</p>
+                  <button class="product__button" type="button">Купить</button>
+                </div>
+                <div class="product__image">
+                  <img src="src/assets/main-chair-desktop.jpg" width="532" height="751" alt="Кресло Антиква" />
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product product--slider">
+                <div class="product__info">
+                  <h2>Дизайнерская мебель</h2>
+                  <h3>Кресло "Антиква"</h3>
+                  <p><span>$380</span>$240</p>
+                  <button class="product__button" type="button">Купить</button>
+                </div>
+                <div class="product__image">
+                  <img src="src/assets/main-chair-desktop.jpg" width="532" height="751" alt="Кресло Антиква" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-scrollbar main-screen__slider-scrollbar"></div>
+          <div class="swiper-pagination main-screen__slider-pagination"></div>
+        </div>
+      </section>
+
+      <section class="news">
+        <div class="container">
+          <div class="grid-news">
+            <!-- карточка 1, назв. раздела -->
+            <div class="flex column flex-center pb-40">
+              <div>
+                <h2>НОВИНКИ</h2>
+                <div class="rect-black"></div>
+              </div>
+            </div>
+            <!-- карточка 2 -->
+            <div class="card">
+              <img class="card-img" src="./src/assets/chair-twilight-desktop.jpg" alt="Стул «Смеркается»">            
+              <p>Стул «Смеркается»</p>
+              <p class="price">$280</p>
+            </div>
+            <!-- карточка 3 -->
+            <div class="card">
+              <img class="card-img" src="./src/assets/chandelier-desktop.jpg" alt="Люстра «Облако»">      
+              <p>Люстра «Облако»</p>
+              <p class="price">$250</p>
+            </div>
+            <!-- карточка 4 -->
+            <div class="card pink">            
+              <img class="card-img" src="./src/assets/table-cream-desktop@2x.png" alt="Стол «Крем брюле»">
+              <p>Стол «Крем брюле»</p>
+              <p class="price">$120</p>
+            </div>
+            <!-- большая карточка -->
+            <div class="card card-big">
+              <img src="./src/assets/chair-white-desktop.jpg" alt="Стул «Белый шоколад»">
+              <p>Стул офисный «Белый шоколад» <br><span class="price">$120</span></p>
+            </div>
+          </div>
+        </div>        
+      </section>
+
+      <section class="clients">
+        <div class="swiper-container main-screen__slider">
+          <div class="swiper-wrapper mb-46">
+            <div class="swiper-slide">
+              <div class="swiper-clients flex column align-center">
+                <div class="avatar">
+                  <img src="./src/assets/avatar.jpg" alt="Аватарка">
+                </div>
+                  <p><b>Елена Новикова</b><br>студентка</p>
+                  <p><i>«Хочу поделиться своими впечатлениями по использованию дивана «Бродвей», заказывала в конце 2016 года. Держится великолепно. Спасибо большое сотрудникам этого чудесного магазина.»</i></p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-clients flex column align-center">
+                <div class="avatar">
+                  <img src="./src/assets/avatar.jpg" alt="Аватарка">
+                </div>
+                  <p><b>Елена Новикова</b><br>студентка</p>
+                  <p><i>«Хочу поделиться своими впечатлениями по использованию дивана «Бродвей», заказывала в конце 2016 года. Держится великолепно. Спасибо большое сотрудникам этого чудесного магазина.»</i></p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-clients flex column align-center">
+                <div class="avatar">
+                  <img src="./src/assets/avatar.jpg" alt="Аватарка">
+                </div>
+                  <p><b>Елена Новикова</b><br>студентка</p>
+                  <p><i>«Хочу поделиться своими впечатлениями по использованию дивана «Бродвей», заказывала в конце 2016 года. Держится великолепно. Спасибо большое сотрудникам этого чудесного магазина.»</i></p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-clients flex column align-center">
+                <div class="avatar">
+                  <img src="./src/assets/avatar.jpg" alt="Аватарка">
+                </div>
+                  <p><b>Елена Новикова</b><br>студентка</p>
+                  <p><i>«Хочу поделиться своими впечатлениями по использованию дивана «Бродвей», заказывала в конце 2016 года. Держится великолепно. Спасибо большое сотрудникам этого чудесного магазина.»</i></p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination main-screen__slider-pagination"></div>
+        </div>
+      </section>
+
+      
+      <div class="bg-pink"></div>
+      <section class="products">
+        <div class="container">
+          <h2>ПОСЛЕДНИЙ ШАНС</h2>
+          <div class="rect-black"></div>
+          <div class="products-slider">
+            <div class="flex mt-38">
+              <p class="pagination-link mr-50">Стулья</p>
+              <p class="pagination-link mr-50">Диваны</p>
+              <p class="pagination-link">Кресла</p>
+            </div>
+
+            <div class="products-grid">
+              <!-- карточка 1 -->
+              <div class="card-vertical">
+                <div class="card-inner">
+                  <p>Стул «Карамель»</p>
+                  <div class="mt-30 flex align-center">
+                    <p class="price">$195</p>
+                    <p class="prev-price">$245</p>
+                  </div>
+                  <img src="./src/assets/chair-caramel-desktop.png" alt="Стул «Карамель»">
+                </div>
+                <button class="buy-btn">КУПИТЬ</button>
+              </div>
+              <!-- карточка 2 -->
+              <div class="card-vertical">
+                <div class="card-inner">
+                  <p>Стул «Облако»</p>
+                  <div class="mt-30 flex align-center">
+                    <p class="price">$200</p>
+                    <p class="prev-price">$250</p>
+                  </div>
+                  <img src="./src/assets/chair-cloud-desktop.jpg" alt="Стул «Облако»">
+                </div>
+                <button class="buy-btn">КУПИТЬ</button>
+              </div>
+              <!-- карточка 3 -->
+              <div class="card-vertical">
+                <div class="card-inner">
+                  <p>Стул «Сова»</p>
+                  <div class="mt-30 flex align-center">
+                    <p class="price">$240</p>
+                    <p class="prev-price">$260</p>
+                  </div>
+                  <img src="./src/assets/chair-owl-desktop.png" alt="Стул «Сова»">
+                </div>
+                <button class="buy-btn">КУПИТЬ</button>
+              </div>
+              <!-- карточка 4 -->
+              <div class="card-vertical">
+                <div class="card-inner">
+                  <p>Стул «Мая»</p>
+                  <div class="mt-30 flex align-center">
+                    <p class="price">$280</p>
+                    <p class="prev-price">$330</p>
+                  </div>
+                  <img src="./src/assets/chair-maya-desktop.jpg" alt="Стул «Мая»">
+                </div>
+                <button class="buy-btn">КУПИТЬ</button>
+              </div>
+              <!-- карточка 5 -->
+              <div class="card-vertical">
+                <div class="card-inner">
+                  <p>Стул «Месси»</p>
+                  <div class="mt-30 flex align-center">
+                    <p class="price">$280</p>
+                    <p class="prev-price">$305</p>
+                  </div>
+                  <img src="./src/assets/chair-messi-desktop.png" alt="Стул «Месси»">
+                </div>
+                <button class="buy-btn">КУПИТЬ</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="footer">
+      <div class="container">
+        <nav class="flex flex-between wrap gap-31">
+          <img src="./src/assets/logo.svg" class="mr-31" alt="Лого">
+          <ul class="footer-nav-list flex wrap">
+            <li><a href="#">ДОСТАВКА</a></li>
+            <li><a href="#">ОПЛАТА</a></li>
+            <li><a href="#">КОНТАКТЫ</a></li>
+            <li><a href="#">ГАРАНТИИ</a></li>
+          </ul>
+        </nav>
+      
+        <div class="contacts flex wrap">
+          <div class="flex">
+            <img src="./src/assets/icon-phone.svg" alt="Иконка-телефон">
+            <p>+7(495) 205-28-14</p>
+          </div>
+          <div class="flex">
+            <img src="./src/assets/icon-mail.svg" alt="Иконка-почта">
+            <p>callium@gmail.com</p>
+          </div>
+        </div>
+        <hr>
+      </div>
+    </section>
+
+    <script src="src/js/lib/swiper.js"></script>
+    <script src="src/js/slider-main.js"></script>
+    <script src="src/js/index.js"></script>
+  </body>
+</html>

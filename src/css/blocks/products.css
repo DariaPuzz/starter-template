@@ -1,0 +1,97 @@
+/* Блок со стульями  */
+
+.products{
+    padding-top: 73px;
+}
+
+.bg-pink{    
+    background-color: #FAECE9;
+    width: 815px;
+    height: 545px;
+    position: absolute;
+    z-index: -1;
+}
+
+.rect-black{
+    background: rgba(48, 48, 50, 1);
+    width: 90px;
+    height: 4px;
+}
+
+.pagination-link{
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.pagination-link:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+.products-grid{
+    display: grid;
+    margin-top: 25px;
+    column-gap: 31px;
+    grid-template-columns: repeat(auto-fill, 208px);
+}
+
+.card-inner{
+    background: rgba(255, 255, 255, 1);
+    padding-top: 26px;
+    padding-left: 23px;
+    border-top: 5px solid rgba(255, 255, 255, 1);
+}
+
+.card-inner img{
+    width: 209px;
+    height: 252px;
+}
+
+.card-inner:hover{
+    border-top: 5px solid rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.buy-btn{
+    background-color: transparent;
+    color: transparent;
+    padding: 18px 66px;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    width: 100%;
+}
+
+.card-inner:hover ~ .buy-btn{
+    background-color: black;
+    color: white;
+}
+
+.prev-price{
+    color: rgba(151, 151, 152, 1);
+    text-decoration: line-through;
+    margin-left: 11px;
+}
+
+.mt-38{
+    margin-top: 38px;
+}
+
+.mr-50{
+    margin-right: 50px;
+}
+
+.mt-30{
+    margin-top: 30px;
+}
+
+@media (max-width: 626px) {
+    .products-grid{
+        justify-content: center;
+    }
+}
+
+@media (max-width: 376px) {
+    .bg-pink{
+        display: none;
+    }
+}

@@ -1,0 +1,42 @@
+/* Подвал сайта  */
+.footer{
+    min-height: 234px;
+    padding-top: 166px;
+}
+
+.footer a{
+    color: rgba(48, 48, 50, 1);    
+}
+
+.footer-nav-list{
+    column-gap: 60px;
+    row-gap: 20px;
+    min-width: 315px;
+}
+
+.contacts{
+    margin-top: 31px;
+    margin-bottom: 31px;
+    row-gap: 20px;
+    column-gap: 51px;
+}
+
+.contacts img{
+    margin-right: 5px;
+}
+
+.pb-22{
+    padding-bottom: 22px;
+}
+
+.mr-31{
+    margin-right: 31px;
+}
+
+.gap-31{
+    row-gap: 31px;
+}
+
+.gap-20{
+    gap: 20px;
+}

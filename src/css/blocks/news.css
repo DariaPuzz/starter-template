@@ -1,0 +1,100 @@
+/* Блок новинки */
+.news{
+    padding-bottom: 102px;
+    padding-top: 120px;
+}
+
+.grid-news{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) 2fr;
+    gap: 30px;
+}
+
+.card{
+    padding-bottom: 16px;
+    max-width: 270px;
+    color: rgba(48, 48, 50, 1);
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+}
+
+.card-img{
+    height: 198px;
+}
+
+.card-first{    
+    font-size: 20px;
+    text-align: left;
+}
+
+.card-big{
+    padding: 19px 40px 26px;
+    width: 570px;
+    grid-column-start: 3;
+    grid-row: 1 / 3;
+}
+
+.card-big img{
+    max-width: 490px;
+    height: auto;
+}
+
+.card p{
+    margin-bottom: 7px;
+}
+
+.price{
+    color: rgba(48, 48, 50, 1);
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.pink{
+    background: rgba(250, 236, 233, 1);
+}
+
+.bg-main{
+    background: rgba(250, 253, 255, 1);
+}
+
+.mw-470{
+    max-width: 570px;
+}
+
+.mt-10{
+    margin-top: 10px;
+}
+
+.pb-40{
+    padding-bottom: 40px;
+}
+
+/* Адаптив */
+
+@media (max-width: 971px) {
+    .news{
+        padding-top: 50px;
+    }
+
+    .grid-news{
+        grid-template-columns: repeat(auto-fill, 270px);
+    }
+
+    .card-big{
+        padding: 0 0 16px 0;
+        grid-column-start: auto;
+        grid-row: auto;
+    }
+
+    .card-big img{
+        max-width: 208px;
+    }    
+}
+
+@media (max-width: 626px) {
+    .grid-news{
+        justify-content: center;
+    }
+}
